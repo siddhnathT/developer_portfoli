@@ -37,7 +37,7 @@ const DATA_EN = {
     {
       id: 0,
       role: "Research Assistant – MEC",
-      company: "Otto-von-Guericke University",
+      company: "Universitätsmedizin Magdeburg",
       period: "2025 – Present",
       description: [
         "Conducting PDAC CT image analysis for medical research.",
@@ -237,7 +237,7 @@ const DATA_EN = {
     },
     {
       id: 5,
-      institution: "Otto-von-Guericke University",
+      institution: "Universitätsmedizin Magdeburg",
       role: "Research Assistant",
       level: 4.0,
       date: "2025-01-01",
@@ -343,7 +343,7 @@ const DATA_DE = {
     {
       id: 0,
       role: "Wissenschaftliche Hilfskraft – MEC",
-      company: "Otto-von-Guericke Universität",
+      company: "Universitätsmedizin Magdeburg",
       period: "2025 – Heute",
       description: [
         "Durchführung von PDAC-CT-Bildanalysen für die medizinische Forschung.",
@@ -463,7 +463,7 @@ const DATA_DE = {
   EDUCATION: [
     {
       degree: "Master of Science in Medical Systems Engineering",
-      institution: "Otto-von-Guericke Universität Magdeburg, Deutschland",
+      institution: "Universitätsmedizin Magdeburg, Deutschland",
       year: "April 2025 – Heute",
       description: "Fokus auf Medizinische Bildgebung, KI in der Medizin und Healthcare IoT."
     },
