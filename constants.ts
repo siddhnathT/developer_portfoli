@@ -42,7 +42,7 @@ const DATA_EN = {
       description: [
         "Conducting PDAC CT image analysis for medical research.",
         "Developing AI-assisted image processing pipelines.",
-        "Collaborating with NCT Heidelberg on clinical AI projects."
+
       ],
       technologies: ["AI", "Medical Imaging", "CT Analysis", "Image Processing"]
     },
@@ -348,7 +348,7 @@ const DATA_DE = {
       description: [
         "Durchführung von PDAC-CT-Bildanalysen für die medizinische Forschung.",
         "Entwicklung von KI-gestützten Bildverarbeitungspipelines.",
-        "Zusammenarbeit mit dem NCT Heidelberg an klinischen KI-Projekten."
+
       ],
       technologies: ["KI", "Medizinische Bildgebung", "CT Analyse", "Bildverarbeitung"]
     },
