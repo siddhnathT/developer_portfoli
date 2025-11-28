@@ -9,7 +9,7 @@ const Footer: React.FC = () => {
           © {new Date().getFullYear()} {PERSONAL_INFO.name}. All rights reserved.
         </p>
         <p className="text-gray-600 text-xs mt-2">
-          Built with React, Tailwind CSS & Google Gemini
+          Built with React, Tailwind CSS
         </p>
       </div>
     </footer>

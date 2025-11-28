@@ -45,3 +45,14 @@ export interface ChatMessage {
   text: string;
   isLoading?: boolean;
 }
+
+export interface CareerTrajectoryItem {
+  id: number;
+  institution: string;
+  role: string;
+  level: number;
+  date: string;
+  end: string;
+  icon: string; // String identifier for the icon
+  description: string;
+}

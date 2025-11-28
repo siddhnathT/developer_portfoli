@@ -1,40 +1,51 @@
-
 import React from 'react';
-import { PERSONAL_INFO } from '../constants';
+import { getData } from '../constants';
+import { useLanguage } from '../contexts/LanguageContext';
 
 const About: React.FC = () => {
-  return (
-    <section id="about" className="py-20 bg-transparent">
-      <div className="container mx-auto px-4">
-         <div className="mb-12">
-          <h2 className="text-4xl md:text-5xl font-bold text-white mb-2">About Me</h2>
-          <div className="w-24 h-1 bg-gradient-to-r from-blue-500 to-transparent"></div>
-        </div>
+  const { language } = useLanguage();
+  const data = getData(language);
+  const { PERSONAL_INFO, UI } = data;
 
-        <div className="grid grid-cols-1 lg:grid-cols-2 gap-12 items-start">
-          <div className="text-gray-300 text-lg leading-relaxed space-y-6 font-light">
-            {PERSONAL_INFO.bio.split('\n\n').map((paragraph, idx) => (
-                <p key={idx}>{paragraph}</p>
-            ))}
+  return (
+    <section id="about" className="py-20 bg-dark/50">
+      <div className="container mx-auto px-4">
+        <div className="flex flex-col md:flex-row items-center gap-12">
+          {/* Image/Visual Side */}
+          <div className="md:w-1/2 relative">
+            <div className="relative z-10 rounded-2xl overflow-hidden border border-white/10 shadow-2xl group">
+              <div className="absolute inset-0 bg-primary/20 group-hover:bg-transparent transition-colors duration-500 z-20"></div>
+              <img
+                src="https://images.unsplash.com/photo-1507238691740-187a5b1d37b8?auto=format&fit=crop&w=800&q=80"
+                alt="Profile"
+                className="w-full h-auto transform group-hover:scale-105 transition-transform duration-700"
+              />
+            </div>
+            {/* Decorative elements */}
+            <div className="absolute -bottom-6 -right-6 w-24 h-24 bg-primary/20 rounded-full blur-2xl"></div>
+            <div className="absolute -top-6 -left-6 w-32 h-32 bg-blue-600/20 rounded-full blur-2xl"></div>
           </div>
-          
-          <div className="relative">
-             {/* Glow effect behind card */}
-             <div className="absolute inset-0 bg-blue-500/10 blur-2xl rounded-xl transform rotate-1"></div>
-             
-             <div className="relative bg-surface/50 backdrop-blur-sm border border-blue-500/20 rounded-xl p-8 shadow-2xl">
-                <h3 className="text-xl font-bold text-white mb-6 flex items-center">
-                    Quick Highlights
-                </h3>
-                <ul className="space-y-4">
-                    {PERSONAL_INFO.highlights.map((item, idx) => (
-                        <li key={idx} className="flex items-start">
-                            <span className="flex-shrink-0 w-2 h-2 mt-2 rounded-full bg-blue-500 mr-4"></span>
-                            <span className="text-gray-300 text-base font-light">{item}</span>
-                        </li>
-                    ))}
-                </ul>
-             </div>
+
+          {/* Content Side */}
+          <div className="md:w-1/2">
+            <h2 className="text-3xl md:text-4xl font-bold text-white mb-6 font-display">
+              {UI.sectionTitles.about} <span className="text-primary">.</span>
+            </h2>
+
+            <div className="space-y-6 text-gray-400 leading-relaxed">
+              <p className="text-lg text-gray-300">
+                {PERSONAL_INFO.bio}
+              </p>
+
+              <div className="grid grid-cols-1 sm:grid-cols-2 gap-4 mt-8">
+                {PERSONAL_INFO.highlights.map((item, index) => (
+                  <div key={index} className="flex items-center space-x-3">
+                    <span className="w-2 h-2 rounded-full bg-primary"></span>
+                    <span className="text-gray-300">{item}</span>
+                  </div>
+                ))}
+              </div>
+            </div>
           </div>
         </div>
       </div>
